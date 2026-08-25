@@ -31,4 +31,3 @@ You'll want to consistently update your local copy of LSB's `base` branch with r
 [You can use git rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request) to send commits from other locations to LSB in order to submit to multiple locations and/or repoint.
 
 Alternatively, pull a fork of LSB and copy **changes only** manually. 
-

@@ -23,7 +23,6 @@ This work was originally planned to be executed over the course of 2x 6-week sta
 
 I'd also like to extend my extreme thanks to Wren and claywar; for absolutely annihilating any estimates I had for when this work would be complete. We're literally _months_ ahead of schedule because of their bonkers work ethics! Also a special thanks to the few brave souls who were willing to test the refactor work as it went on, you've helped us shake out a lot of bugs!
 
-
 ## Background
 
 We use Lua (Portuguese for Moon, not an acronym) as a scripting language for quick iteration, and to lower the barrier to entry for newcomers. Aside from a couple of quirks that get under peoples' skin (1-indexed arrays); it is a wonderful language that is very fast to pick up and has surprising versatility.
@@ -63,7 +62,6 @@ With the new design, scripts are read once at startup, and their various functio
 <img src="https://user-images.githubusercontent.com/1389729/103680388-c8ef2c00-4f8e-11eb-8632-f589d0d9f9b6.png" width="400" height="300" />
 </br>
 
-
 `The fabled 20x performance improvement`
 
 _This work was/is possible without using Sol, and was prototyped without it, but that was MUCH harder to pull off. It was made nearly trivial to implement by leaning on Sol._
@@ -71,7 +69,6 @@ _This work was/is possible without using Sol, and was prototyped without it, but
 **Memory Impact**
 
 In the grand scheme of the entire program, our overall Lua memory usage has gone up from 6mb to 28mb per instance. An instance is already running at 700-1000mb usage, so this isn't much of an impact considering the performance gains.
-
 
 **Live reloading scripts**
 

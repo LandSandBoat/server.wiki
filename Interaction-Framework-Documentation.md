@@ -6,7 +6,6 @@ The common term used for quests and missions in this document and in the code is
 <!-- TODO: Fix link to proper file in repository -->
 See [Full Quest Example](Full-Quest-Example) quest file for a full example of how a quest can be defined.
 
-
 Sections
 ---
 
@@ -55,9 +54,6 @@ Similarly, the last argument, `globalVars`, can be used to get variables that ar
 
 > Note, that this applies to all variables, no matter what name you give them. The framework will automatically fetch the quest variable with the name supplied. If the variable has spaces or other special characters, you can also use the format `questVars['my var']`, which will result in the same outcome for that variable.
 
-
-
-
 Actions
 -----
 
@@ -83,7 +79,6 @@ quest:sequence({ text = 11470, wait = 1000 }, { text = 11471, face = 82, wait = 
 -- (see video of this NPC in action here: https://youtu.be/vwfoYUN-rs8?t=1421)
 ```
 
-
 Within a section, there's multiple ways of accomplishing the same action in order to reduce the amount of code needed in places. The examples in the below code segment will result in the same outcome:
 ```lua
     -- If an NPC has an onTrigger function that just has one action, you can omit everything except the one action:
@@ -104,7 +99,6 @@ Within a section, there's multiple ways of accomplishing the same action in orde
         end,
     },
 ```
-
 
 Action modifiers
 ------
@@ -138,7 +132,6 @@ quest:event(XXX):cutscene()
 quest:message(YYY):face(player)
 ```
 
-
 Action table shorthand
 ---
 
@@ -164,7 +157,6 @@ Possible action shorthand formats are currently:
 -- (see video of this NPC in action here: https://youtu.be/vwfoYUN-rs8?t=1421)
 ```
 
-
 Container helpers
 ---------
 
@@ -183,9 +175,6 @@ There can be other helpers too, like on quests and missions:
 quest:begin(player) -- Starts the quest for the player by adding it to their quest log
 quest:complete(player) -- Completes the quest for the player, and returns true if succesful
 ```
-
-
-
 
 Handlers
 ---
@@ -250,8 +239,6 @@ Below is a more-exhaustive mock example of how a section can be set up, and it t
 }
 ```
 
-
-
 Default actions
 ----
 
@@ -268,7 +255,6 @@ return {
 }
 ```
 
-
 Framework internals
 ----
 
@@ -280,8 +266,6 @@ Since the framework has to be backwards-compatible with existing quest logic in 
 1. Start priority events from this interaction framework
 2. Switch between regular events from the interaction framework, and running the corresponding function in the NPC/zone lua file.
 3. Default actions from the framework, if the NPC/zone lua did not do anything.
-
-
 
 Commands
 ----

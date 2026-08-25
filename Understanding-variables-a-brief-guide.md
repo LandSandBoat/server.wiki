@@ -6,7 +6,6 @@
  - local - That which is not global is limited to a particular section or "[scope](https://en.wikipedia.org/wiki/Scope_(computer_science))"
  - global - This means it is not limited in scope, and the variable is "visible" to the entire programs. It's everywhere.
 
-
 # In lua
 ```lua
 local stuff = thing
